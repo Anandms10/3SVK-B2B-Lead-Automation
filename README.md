@@ -1,1 +1,0 @@
-# 3SVK-B2B-Lead-Automation
